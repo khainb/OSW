@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+# datasets (see README, "Data")
+data/
+# written by the experiments
+experiments/*/results/
+experiments/output/
